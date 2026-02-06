@@ -1,0 +1,581 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Dev | Patricia</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Particules de fond -->
+    <div id="particles"></div>
+    
+    <!-- Code rain effect -->
+    <canvas id="matrix"></canvas>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-logo">
+            <span class="logo-bracket">&lt;</span>
+            <span class="logo-text">Dev</span>
+            <span class="logo-bracket">/&gt;</span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="#home" class="nav-link active">Accueil</a></li>
+            <li><a href="#about" class="nav-link">À propos</a></li>
+            <li><a href="#skills" class="nav-link">Compétences</a></li>
+            <li><a href="#projects" class="nav-link">Projets</a></li>
+            <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+        <div class="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu">
+        <ul>
+            <li><a href="#home">Accueil</a></li>
+            <li><a href="#about">À propos</a></li>
+            <li><a href="#skills">Compétences</a></li>
+            <li><a href="#projects">Projets</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </div>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <div class="terminal-window">
+                <div class="terminal-header">
+                    <div class="terminal-buttons">
+                        <span class="btn-close"></span>
+                        <span class="btn-minimize"></span>
+                        <span class="btn-maximize"></span>
+                    </div>
+                    <span class="terminal-title">portfolio.js</span>
+                </div>
+                <div class="terminal-body">
+                    <div class="code-line">
+                        <span class="line-number">1</span>
+                        <span class="code-keyword">const</span> 
+                        <span class="code-variable">developer</span> 
+                        <span class="code-operator">=</span> 
+                        <span class="code-bracket">{</span>
+                    </div>
+                    <div class="code-line">
+                        <span class="line-number">2</span>
+                        <span class="code-property">  name:</span> 
+                        <span class="code-string">"<span id="typed-name"></span>"</span><span class="code-comma">,</span>
+                    </div>
+                    <div class="code-line">
+                        <span class="line-number">3</span>
+                        <span class="code-property">  role:</span> 
+                        <span class="code-string">"<span id="typed-role"></span>"</span><span class="code-comma">,</span>
+                    </div>
+                    <div class="code-line">
+                        <span class="line-number">4</span>
+                        <span class="code-property">  passion:</span> 
+                        <span class="code-string">"Créer des expériences web"</span><span class="code-comma">,</span>
+                    </div>
+                    <div class="code-line">
+                        <span class="line-number">5</span>
+                        <span class="code-property">  available:</span> 
+                        <span class="code-boolean">true</span>
+                    </div>
+                    <div class="code-line">
+                        <span class="line-number">6</span>
+                        <span class="code-bracket">}</span><span class="code-semicolon">;</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-text">
+                <h1 class="glitch" data-text="Développeur Full Stack">Développeur Full Stack</h1>
+                <p class="hero-subtitle">Transformant des idées en code élégant</p>
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn btn-primary">
+                        <span>Voir mes projets</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                    <a href="#contact" class="btn btn-secondary">
+                        <span>Me contacter</span>
+                        <i class="fas fa-envelope"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="mouse">
+                <div class="wheel"></div>
+            </div>
+            <span>Scroll</span>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">
+                <span class="title-bracket">&lt;</span>
+                À propos
+                <span class="title-bracket">/&gt;</span>
+            </h2>
+            <div class="about-content">
+                <div class="about-image">
+                    <div class="image-frame">
+                        <div class="image-placeholder">
+                            <i class="fas fa-user-astronaut"></i>
+                        </div>
+                        <div class="image-decoration"></div>
+                    </div>
+                </div>
+                <div class="about-text">
+                    <div class="code-comment">// Qui suis-je ?</div>
+                    <h3>Passionné par le développement web</h3>
+                    <p>
+                        Je suis un développeur Full Stack passionné par la création d'applications 
+                        web modernes et performantes. Avec une expertise en <span class="highlight">React.js</span>, 
+                        <span class="highlight">Python</span>, <span class="highlight">Django</span> et bien plus, 
+                        je transforme vos idées en solutions digitales innovantes.
+                    </p>
+                    <p>
+                        Mon approche combine créativité et rigueur technique pour livrer 
+                        des projets qui dépassent les attentes.
+                    </p>
+                    <div class="stats">
+                        <div class="stat-item">
+                            <span class="stat-number" data-target="10">0</span>
+                            <span class="stat-label">Projets</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number" data-target="3">0</span>
+                            <span class="stat-label">Années d'exp.</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number" data-target="100">0</span>
+                            <span class="stat-label">Cafés</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <h2 class="section-title">
+                <span class="title-bracket">&lt;</span>
+                Compétences
+                <span class="title-bracket">/&gt;</span>
+            </h2>
+            <div class="skills-container">
+                <div class="skill-card" data-skill="react">
+                    <div class="skill-icon">
+                        <i class="fab fa-react"></i>
+                    </div>
+                    <h3>React.js</h3>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-progress="90"></div>
+                    </div>
+                    <span class="skill-percent">90%</span>
+                    <div class="skill-tags">
+                        <span>Hooks</span>
+                        <span>Redux</span>
+                        <span>Next.js</span>
+                    </div>
+                </div>
+
+                <div class="skill-card" data-skill="python">
+                    <div class="skill-icon">
+                        <i class="fab fa-python"></i>
+                    </div>
+                    <h3>Python</h3>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-progress="85"></div>
+                    </div>
+                    <span class="skill-percent">85%</span>
+                    <div class="skill-tags">
+                        <span>Flask</span>
+                        <span>FastAPI</span>
+                        <span>Scripting</span>
+                    </div>
+                </div>
+
+                <div class="skill-card" data-skill="django">
+                    <div class="skill-icon">
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M11.146 0h3.924v18.166c-2.013.382-3.491.535-5.096.535-4.791 0-7.288-2.166-7.288-6.32 0-4.002 2.65-6.6 6.753-6.6.637 0 1.121.05 1.707.203zm0 9.143a3.894 3.894 0 00-1.325-.204c-1.988 0-3.134 1.223-3.134 3.365 0 2.09 1.096 3.236 3.109 3.236.433 0 .79-.025 1.35-.102V9.142zM21.314 6.06v9.098c0 3.134-.229 4.638-.917 5.937-.637 1.249-1.478 2.039-3.211 2.905l-3.644-1.733c1.733-.815 2.574-1.53 3.109-2.625.561-1.121.739-2.421.739-5.835V6.059h3.924zM17.39.021h3.924v4.026H17.39z"/>
+                        </svg>
+                    </div>
+                    <h3>Django</h3>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-progress="80"></div>
+                    </div>
+                    <span class="skill-percent">80%</span>
+                    <div class="skill-tags">
+                        <span>REST API</span>
+                        <span>ORM</span>
+                        <span>Auth</span>
+                    </div>
+                </div>
+
+                <div class="skill-card" data-skill="javascript">
+                    <div class="skill-icon">
+                        <i class="fab fa-js"></i>
+                    </div>
+                    <h3>JavaScript</h3>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-progress="95"></div>
+                    </div>
+                    <span class="skill-percent">95%</span>
+                    <div class="skill-tags">
+                        <span>ES6+</span>
+                        <span>Node.js</span>
+                        <span>TypeScript</span>
+                    </div>
+                </div>
+
+                <div class="skill-card" data-skill="html">
+                    <div class="skill-icon">
+                        <i class="fab fa-html5"></i>
+                    </div>
+                    <h3>HTML5</h3>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-progress="95"></div>
+                    </div>
+                    <span class="skill-percent">95%</span>
+                    <div class="skill-tags">
+                        <span>Sémantique</span>
+                        <span>SEO</span>
+                        <span>A11y</span>
+                    </div>
+                </div>
+
+                <div class="skill-card" data-skill="css">
+                    <div class="skill-icon">
+                        <i class="fab fa-css3-alt"></i>
+                    </div>
+                    <h3>CSS3</h3>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-progress="90"></div>
+                    </div>
+                    <span class="skill-percent">90%</span>
+                    <div class="skill-tags">
+                        <span>SASS</span>
+                        <span>Tailwind</span>
+                        <span>Animations</span>
+                    </div>
+                </div>
+
+                <div class="skill-card" data-skill="php">
+                    <div class="skill-icon">
+                        <i class="fab fa-php"></i>
+                    </div>
+                    <h3>PHP</h3>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-progress="75"></div>
+                    </div>
+                    <span class="skill-percent">75%</span>
+                    <div class="skill-tags">
+                        <span>Laravel</span>
+                        <span>MySQL</span>
+                        <span>API</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2 class="section-title">
+                <span class="title-bracket">&lt;</span>
+                Projets
+                <span class="title-bracket">/&gt;</span>
+            </h2>
+            <div class="project-filters">
+                <button class="filter-btn active" data-filter="all">Tous</button>
+                <button class="filter-btn" data-filter="react">React</button>
+                <button class="filter-btn" data-filter="python">Python</button>
+                <button class="filter-btn" data-filter="php">PHP</button>
+            </div>
+            <div class="projects-grid">
+                <div class="project-card" data-category="react">
+                    <div class="project-image">
+                        <div class="project-placeholder">
+                            <i class="fab fa-react"></i>
+                        </div>
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="#" class="project-link"><i class="fab fa-github"></i></a>
+                                <a href="#" class="project-link"><i class="fas fa-external-link-alt"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>E-Commerce Dashboard</h3>
+                        <p>Dashboard admin complet avec analytics en temps réel</p>
+                        <div class="project-tech">
+                            <span>React</span>
+                            <span>Redux</span>
+                            <span>Node.js</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card" data-category="python">
+                    <div class="project-image">
+                        <div class="project-placeholder python">
+                            <i class="fab fa-python"></i>
+                        </div>
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="#" class="project-link"><i class="fab fa-github"></i></a>
+                                <a href="#" class="project-link"><i class="fas fa-external-link-alt"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>API REST Django</h3>
+                        <p>API backend scalable avec authentification JWT</p>
+                        <div class="project-tech">
+                            <span>Python</span>
+                            <span>Django</span>
+                            <span>PostgreSQL</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card" data-category="react">
+                    <div class="project-image">
+                        <div class="project-placeholder">
+                            <i class="fas fa-mobile-alt"></i>
+                        </div>
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="#" class="project-link"><i class="fab fa-github"></i></a>
+                                <a href="#" class="project-link"><i class="fas fa-external-link-alt"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>App Mobile React Native</h3>
+                        <p>Application de fitness avec suivi des performances</p>
+                        <div class="project-tech">
+                            <span>React Native</span>
+                            <span>Expo</span>
+                            <span>Firebase</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card" data-category="php">
+                    <div class="project-image">
+                        <div class="project-placeholder php">
+                            <i class="fab fa-php"></i>
+                        </div>
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="#" class="project-link"><i class="fab fa-github"></i></a>
+                                <a href="#" class="project-link"><i class="fas fa-external-link-alt"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>CMS Laravel</h3>
+                        <p>Système de gestion de contenu personnalisé</p>
+                        <div class="project-tech">
+                            <span>PHP</span>
+                            <span>Laravel</span>
+                            <span>MySQL</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card" data-category="python">
+                    <div class="project-image">
+                        <div class="project-placeholder python">
+                            <i class="fas fa-robot"></i>
+                        </div>
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="#" class="project-link"><i class="fab fa-github"></i></a>
+                                <a href="#" class="project-link"><i class="fas fa-external-link-alt"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Bot Discord ML</h3>
+                        <p>Bot intelligent avec analyse de sentiment</p>
+                        <div class="project-tech">
+                            <span>Python</span>
+                            <span>TensorFlow</span>
+                            <span>Discord.py</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card" data-category="react">
+                    <div class="project-image">
+                        <div class="project-placeholder">
+                            <i class="fas fa-chart-line"></i>
+                        </div>
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="#" class="project-link"><i class="fab fa-github"></i></a>
+                                <a href="#" class="project-link"><i class="fas fa-external-link-alt"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Trading Platform</h3>
+                        <p>Plateforme de trading crypto avec graphiques live</p>
+                        <div class="project-tech">
+                            <span>React</span>
+                            <span>WebSocket</span>
+                            <span>D3.js</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">
+                <span class="title-bracket">&lt;</span>
+                Contact
+                <span class="title-bracket">/&gt;</span>
+            </h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="terminal-window contact-terminal">
+                        <div class="terminal-header">
+                            <div class="terminal-buttons">
+                                <span class="btn-close"></span>
+                                <span class="btn-minimize"></span>
+                                <span class="btn-maximize"></span>
+                            </div>
+                            <span class="terminal-title">contact.sh</span>
+                        </div>
+                        <div class="terminal-body">
+                            <div class="terminal-line">
+                                <span class="prompt">$</span>
+                                <span class="command">echo $EMAIL</span>
+                            </div>
+                            <div class="terminal-output">harilalaopatricia@gmail.com</div>
+                            <div class="terminal-line">
+                                <span class="prompt">$</span>
+                                <span class="command">echo $LOCATION</span>
+                            </div>
+                            <div class="terminal-output">Madagascar</div>
+                            <div class="terminal-line">
+                                <span class="prompt">$</span>
+                                <span class="command">echo $STATUS</span>
+                            </div>
+                            <div class="terminal-output success">Disponible pour stage, alternance, job, freelance ✓</div>
+                            <div class="terminal-line">
+                                <span class="prompt">$</span>
+                                <span class="cursor">_</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="social-links">
+                        <a href="https://github.com/E3pA82" class="social-link" data-tooltip="GitHub">
+                            <i class="fab fa-github"></i>
+                        </a>
+                        <a href="https://www.linkedin.com/in/patricia-fenofitiavana-1536113ab/" class="social-link" data-tooltip="LinkedIn">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                        <a href="#" class="social-link" data-tooltip="Twitter">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="https://codepen.io/Patricia-FENOFITIAVANA" class="social-link" data-tooltip="CodePen">
+                            <i class="fab fa-codepen"></i>
+                        </a>
+                    </div>
+                </div>
+                <form class="contact-form" action="https://formspree.io/f/mojnqqne" id="contactForm" method="POST">
+                    <div class="form-group">
+                        <label for="name">
+                            <span class="label-text">Nom</span>
+                            <span class="label-required">*</span>
+                        </label>
+                        <input type="text" id="name" name="name" required placeholder="John Doe">
+                        <span class="input-focus"></span>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">
+                            <span class="label-text">Email</span>
+                            <span class="label-required">*</span>
+                        </label>
+                        <input type="email" id="email" name="email" required placeholder="john@email.com">
+                        <span class="input-focus"></span>
+                    </div>
+                    <div class="form-group">
+                        <label for="subject">
+                            <span class="label-text">Sujet</span>
+                        </label>
+                        <input type="text" id="subject" name="subject" placeholder="Projet web">
+                        <span class="input-focus"></span>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">
+                            <span class="label-text">Message</span>
+                            <span class="label-required">*</span>
+                        </label>
+                        <textarea id="message" name="message" required placeholder="Décrivez votre projet..."></textarea>
+                        <span class="input-focus"></span>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-submit">
+                        <span>Envoyer</span>
+                        <i class="fas fa-paper-plane"></i>
+                        <div class="btn-loading">
+                            <div class="spinner"></div>
+                        </div>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <span class="logo-bracket">&lt;</span>
+                    <span class="logo-text">Dev</span>
+                    <span class="logo-bracket">/&gt;</span>
+                </div>
+                <p class="footer-text">
+                    Conçu et développé avec <span class="heart">❤</span> et beaucoup de <span class="coffee">☕</span>
+                </p>
+                <p class="footer-copyright">
+                    &copy; 2026 Patricia FENOFITIAVANA. Tous droits réservés.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to top -->
+    <button id="backToTop" class="back-to-top">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <!-- Cursor -->
+    <div class="cursor"></div>
+    <div class="cursor-follower"></div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
