@@ -281,17 +281,6 @@ function animateCounter(element) {
 }
 
 // ==================== //
-// Skills Animation
-// ==================== //
-function animateSkills() {
-    skillCards.forEach(card => {
-        const progress = card.querySelector('.skill-progress');
-        const targetWidth = progress.getAttribute('data-progress');
-        progress.style.width = targetWidth + '%';
-    });
-}
-
-// ==================== //
 // Project Filters
 // ==================== //
 filterBtns.forEach(btn => {
